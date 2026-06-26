@@ -1,0 +1,728 @@
+{
+  "info": {
+    "_postman_id": "66f275c1-cc4e-44b8-9553-02ccab79679b",
+    "name": "reservaciones",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "32290489"
+  },
+  "item": [
+    {
+      "name": "http://localhost:8080/api/clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/clientes",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n            \"nombre\": \"Miguel\",\r\n            \"apellido\": \"Mayoral\",\r\n            \"telefono\": \"556328344\",\r\n            \"correo\": \"miguel@email.com\",\r\n            \"direccion\": \"Oaxaca\"\r\n        \r\n        }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/clientes/1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clientes/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/clientes/4",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n            \"nombre\": \"Miguel Angel\",\r\n            \"apellido\": \"Mayoral\",\r\n            \"telefono\": \"556328344\",\r\n            \"correo\": \"miguel@email.com\",\r\n            \"direccion\": \"Oaxaca\"\r\n        \r\n        }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/clientes/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/clientes/1",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/clientes/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "clientes",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/catalogos",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n            \"nombre\": \"Miguel\",\r\n            \"apellido\": \"Mayoral\",\r\n            \"telefono\": \"556328344\",\r\n            \"correo\": \"miguel@email.com\",\r\n            \"direccion\": \"Oaxaca\"\r\n        \r\n        }"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/catalogos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "catalogos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/catalogos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "    {\r\n            \r\n            \"nombreCategoria\": \"Habitación 1 Persona\",\r\n            \"capacidadPersonas\": 4,\r\n            \"descripcion\": \"Habitación Familiar\",\r\n            \"precioBase\": 1300.30,\r\n            \"amenidades\": \"kit de higiene, botellas de agua, toallas\"\r\n            \r\n        }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/catalogos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "catalogos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/catalogos/3",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": " {\r\n            \r\n            \"nombreCategoria\": \"Habitación 1 Persona\",\r\n            \"capacidadPersonas\": 4,\r\n            \"descripcion\": \"Habitación Familiar\",\r\n            \"precioBase\": 1350.30,\r\n            \"amenidades\": \"kit de higiene, botellas de agua, toallas\"\r\n            \r\n        }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/catalogos/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "catalogos",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/catalogos/3",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/catalogos/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "catalogos",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/habitaciones",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/habitaciones",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "habitaciones"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/habitaciones",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"numeroHabitacion\": 103,\r\n    \"piso\": 1,\r\n    \"descripcion\": \"Habitacion sencilla\",\r\n    \"precioBaseNoche\": 400.9,\r\n    \"capacidad\": 2,\r\n    \"idCatalogo\":1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/habitaciones",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "habitaciones"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/habitaciones/2",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"numeroHabitacion\": 103,\r\n    \"piso\": 1,\r\n    \"descripcion\": \"Habitacion sencilla pero bonita uwu\",\r\n    \"precioBaseNoche\": 400.9,\r\n    \"capacidad\": 2,\r\n    \"idCatalogo\":1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/habitaciones/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "habitaciones",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/habitaciones/2",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/habitaciones/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "habitaciones",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/tarjetas",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"titular\": \"Sandra Mendez\",\r\n    \"numeroTarjeta\":\"1234123412341234\",\r\n    \"fechaExpiracion\": \"12/34\",\r\n    \"cvv\": \"123\",\r\n    \"banco\":\"Banco Azteca\",\r\n    \"tipoTarjeta\":\"credito\",\r\n    \"idCliente\":2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/tarjetas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tarjetas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/tarjetas/3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/tarjetas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tarjetas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/tarjetas/3",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"titular\": \"Sandra Mendez Rosales\",\r\n    \"numeroTarjeta\":\"1234123412341234\",\r\n    \"fechaExpiracion\": \"12/34\",\r\n    \"cvv\": \"123\",\r\n    \"banco\":\"Banco Azteca\",\r\n    \"tipoTarjeta\":\"credito\",\r\n    \"idCliente\":2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/tarjetas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tarjetas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/tarjetas/3",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/tarjetas/3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "tarjetas",
+            "3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/paquetes",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"titular\": \"Sandra Mendez\",\r\n    \"numeroTarjeta\":\"1234123412341234\",\r\n    \"fechaExpiracion\": \"12/34\",\r\n    \"cvv\": \"123\",\r\n    \"banco\":\"Banco Azteca\",\r\n    \"tipoTarjeta\":\"credito\",\r\n    \"idCliente\":2\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/paquetes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "paquetes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/paquetes",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombrePaquete\": \"Paquete Verano\",\r\n    \"descripcion\": \"Descuento especial de verano\",\r\n    \"porcentajeDescuento\": 15,\r\n    \"fechaInicioVigencia\": \"2026-06-01T00:00:00\",\r\n    \"fechaFinVigencia\": \"2026-08-31T23:59:59\",\r\n    \"condiciones\": \"Aplica de lunes a jueves\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/paquetes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "paquetes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/paquetes/vigentes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/paquetes/vigentes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "paquetes",
+            "vigentes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/paquetes/1",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              ""
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "        {\r\n            \"nombrePaquete\": \"Vacaiones navideñas\",\r\n            \"descripcion\": \"Promocion de vacaiones\",\r\n            \"porcentajeDescuento\": 15,\r\n            \"fechaInicioVigencia\": \"2026-01-15T08:30:00\",\r\n            \"fechaFinVigencia\": \"2026-12-31T23:59:59\",\r\n            \"condiciones\": \"pagar al menos un 50% para asegura hospedaje\"\r\n        }",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/paquetes/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "paquetes",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/paquetes/1",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/paquetes/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "paquetes",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/reservaciones",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"idCliente\": 2,\r\n    \"idHabitacion\": 1,\r\n    \"idTarjeta\": 2,\r\n    \"idPaquete\": 2,\r\n    \"fechaEntrada\": \"2026-07-10T14:00:00\",\r\n    \"fechaSalida\": \"2026-07-15T12:00:00\",\r\n    \"cantidadHuespedes\": 2\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/reservaciones",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservaciones"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/reservaciones/21",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/reservaciones/21",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservaciones",
+            "21"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/reservaciones/21",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/reservaciones/21",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reservaciones",
+            "21"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/habitaciones/disponibles",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"nombrePaquete\": \"Paquete Verano\",\r\n    \"descripcion\": \"Descuento especial de verano\",\r\n    \"porcentajeDescuento\": 15,\r\n    \"fechaInicioVigencia\": \"2026-06-01T00:00:00\",\r\n    \"fechaFinVigencia\": \"2026-08-31T23:59:59\",\r\n    \"condiciones\": \"Aplica de lunes a jueves\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/habitaciones/disponibles?fechaEntrada=2026-08-10T14:00:00&fechaSalida=2026-08-15T12:00:00&huespedes=2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "habitaciones",
+            "disponibles"
+          ],
+          "query": [
+            {
+              "key": "fechaEntrada",
+              "value": "2026-08-10T14:00:00"
+            },
+            {
+              "key": "fechaSalida",
+              "value": "2026-08-15T12:00:00"
+            },
+            {
+              "key": "huespedes",
+              "value": "2"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/reportes/reservaciones-confimadas",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"idCliente\": 1,\r\n    \"idHabitacion\": 1,\r\n    \"idTarjeta\": 1,\r\n    \"idPaquete\": 1,\r\n    \"fechaEntrada\": \"2026-07-10T14:00:00\",\r\n    \"fechaSalida\": \"2026-07-15T12:00:00\",\r\n    \"cantidadHuespedes\": 2\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/reportes/reservaciones-confimadas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "reportes",
+            "reservaciones-confimadas"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
